@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "design-systems": {
+      "type": "http",
+      "url": "https://design-systems-mcp.southleft.com/mcp"
+    },
+    "stitch": {
+      "command": "npx",
+      "args": ["-y", "stitch-mcp"],
+      "env": {
+        "GOOGLE_CLOUD_PROJECT": "plasma-streamer-490800-g5"
+      }
+    }
+  }
+}

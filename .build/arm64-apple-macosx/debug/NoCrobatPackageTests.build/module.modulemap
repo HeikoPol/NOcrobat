@@ -1,0 +1,4 @@
+module NoCrobatPackageTests {
+    header "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/NoCrobatPackageTests-Swift.h"
+    requires objc
+}

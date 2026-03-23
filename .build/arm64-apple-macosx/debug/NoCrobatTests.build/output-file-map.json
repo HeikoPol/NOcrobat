@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/master.swiftdeps"
+  },
+  "/Users/heikopolinski/Documents/NOcrobat/Tests/NoCrobatTests/NoCrobatTests.swift": {
+    "dependencies": "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests.d",
+    "object": "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests.swift.o",
+    "swiftmodule": "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests.swiftdeps"
+  }
+}

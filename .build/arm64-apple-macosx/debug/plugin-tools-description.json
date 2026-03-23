@@ -1,0 +1,1168 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.xctest/Contents/MacOS/NoCrobatPackageTests",
+      "packagePath" : "/Users/heikopolinski/Documents/NOcrobat",
+      "productName" : "NoCrobatPackageTests"
+    }
+  ],
+  "copyCommands" : {
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat_NoCrobat.bundle/Assets.xcassets" : {
+      "inputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Resources/Assets.xcassets"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat_NoCrobat.bundle/Assets.xcassets"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.NoCrobat-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/sources",
+      "importPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/NoCrobatApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/ActionButton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/CardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SearchBar.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SidebarView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/TagChip.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Theme.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Binder/BinderView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Editor/EditorView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/DocumentSetupView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/NewSessionView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/LibraryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Organizer/OrganizerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Signatures/SignatureStudioView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Artifact.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/DataStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Tag.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Workspace.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/FileManagerService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/OCRService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/PDFService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/SignatureProcessingService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/ThumbnailService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<NoCrobat-arm64-apple-macosx15.0-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "NoCrobat",
+      "moduleOutputPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobat.swiftmodule",
+      "objects" : [
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/AppState.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ContentView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NoCrobatApp.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ActionButton.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/CardView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SearchBar.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SidebarView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/TagChip.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Theme.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/BinderView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/EditorView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DocumentSetupView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NewSessionView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/LibraryView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SettingsView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OrganizerView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureStudioView.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Artifact.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DataStore.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Tag.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Workspace.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/FileManagerService.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OCRService.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/PDFService.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureProcessingService.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ThumbnailService.swift.o",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "NoCrobat_main",
+        "-swift-version",
+        "5",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "nocrobat"
+      ],
+      "outputFileMapPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NoCrobatApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ActionButton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/CardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SearchBar.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SidebarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/TagChip.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Theme.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/BinderView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/EditorView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DocumentSetupView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NewSessionView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/LibraryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OrganizerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureStudioView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Artifact.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DataStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Tag.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Workspace.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/FileManagerService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OCRService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/PDFService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureProcessingService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ThumbnailService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobat.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/AppState.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/ContentView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/NoCrobatApp.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/ActionButton.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/CardView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SearchBar.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SidebarView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/TagChip.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Theme.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Binder/BinderView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Editor/EditorView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/DocumentSetupView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/NewSessionView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/LibraryView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/SettingsView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Organizer/OrganizerView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Signatures/SignatureStudioView.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Artifact.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/DataStore.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Tag.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Workspace.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/FileManagerService.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/OCRService.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/PDFService.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/SignatureProcessingService.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/ThumbnailService.swift",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NoCrobatPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/sources",
+      "importPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobatTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NoCrobatPackageTests",
+      "moduleOutputPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobatPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/NoCrobatPackageTests-Swift.h",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "nocrobat"
+      ],
+      "outputFileMapPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobatPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NoCrobatTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/sources",
+      "importPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Tests/NoCrobatTests/NoCrobatTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NoCrobatTests",
+      "moduleOutputPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobatTests.swiftmodule",
+      "objects" : [
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "nocrobat"
+      ],
+      "outputFileMapPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules/NoCrobatTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/heikopolinski/Documents/NOcrobat/Tests/NoCrobatTests/NoCrobatTests.swift"
+      ],
+      "tempsPath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "NoCrobat" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "NoCrobat",
+      "-package-name",
+      "nocrobat",
+      "-incremental",
+      "-c",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/AppState.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/ContentView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/NoCrobatApp.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/ActionButton.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/CardView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SearchBar.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SidebarView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/TagChip.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Theme.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Binder/BinderView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Editor/EditorView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/DocumentSetupView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/NewSessionView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/LibraryView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/SettingsView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Organizer/OrganizerView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Signatures/SignatureStudioView.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Artifact.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/DataStore.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Tag.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Workspace.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/FileManagerService.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/OCRService.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/PDFService.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/SignatureProcessingService.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/ThumbnailService.swift",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "NoCrobat_main",
+      "-swift-version",
+      "5",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "nocrobat",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "NoCrobatPackageTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "NoCrobatPackageTests",
+      "-package-name",
+      "nocrobat",
+      "-incremental",
+      "-c",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/NoCrobatPackageTests-Swift.h",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "nocrobat",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "NoCrobatTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "NoCrobatTests",
+      "-package-name",
+      "nocrobat",
+      "-incremental",
+      "-c",
+      "/Users/heikopolinski/Documents/NOcrobat/Tests/NoCrobatTests/NoCrobatTests.swift",
+      "-I",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "nocrobat",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "NoCrobat" : [
+
+    ],
+    "NoCrobatPackageTests" : [
+      "NoCrobatTests",
+      "NoCrobat"
+    ],
+    "NoCrobatTests" : [
+      "NoCrobat"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat-entitlement.plist"
+    },
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/App/NoCrobatApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/ActionButton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/CardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SearchBar.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/SidebarView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Components/TagChip.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Design/Theme.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Binder/BinderView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Editor/EditorView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/DocumentSetupView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Ingest/NewSessionView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/LibraryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Library/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Organizer/OrganizerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Features/Signatures/SignatureStudioView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Artifact.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/DataStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Tag.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Models/Workspace.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/FileManagerService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/OCRService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/PDFService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/SignatureProcessingService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Sources/NoCrobat/Services/ThumbnailService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/sources"
+    },
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ActionButton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Artifact.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/BinderView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/CardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DataStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DocumentSetupView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/EditorView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/FileManagerService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/LibraryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NewSessionView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NoCrobatApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OCRService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OrganizerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/PDFService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SearchBar.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SidebarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureProcessingService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureStudioView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Tag.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/TagChip.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Theme.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ThumbnailService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Workspace.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.product/Objects.LinkFileList"
+    },
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/sources"
+    },
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ActionButton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Artifact.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/BinderView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/CardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DataStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/DocumentSetupView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/EditorView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/FileManagerService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/LibraryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NewSessionView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/NoCrobatApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OCRService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/OrganizerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/PDFService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SearchBar.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SidebarView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureProcessingService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/SignatureStudioView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Tag.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/TagChip.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Theme.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/ThumbnailService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/Workspace.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobat.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/NoCrobatTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/heikopolinski/Documents/NOcrobat/Tests/NoCrobatTests/NoCrobatTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/NoCrobatTests.build/sources"
+    },
+    "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/heikopolinski/Documents/NOcrobat/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}
